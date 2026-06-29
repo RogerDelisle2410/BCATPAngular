@@ -1,0 +1,40 @@
+trigger:
+- master
+
+pool:
+  vmImage: 'windows-latest'
+
+steps:
+
+# Restore .NET  
+- task: DotNetCoreCLI@2
+  displayName: "Restore .NET"
+  inputs:
+    command: 'restore'
+    projects: 'BCATPAngular/BCATPAngular.csproj'
+
+# Publish .NET (this will include dist IF your .csproj copies it)
+- task: DotNetCoreCLI@2
+  displayName: "Publish .NET"
+  inputs:
+    command: 'publish'
+    projects: 'BCATPAngular/BCATPAngular.csproj'
+    arguments: '--configuration Release --output $(Build.ArtifactStagingDirectory)/publish'
+    publishWebProjects: false
+
+# Zip the published output
+- task: ArchiveFiles@2
+  displayName: "Zip publish folder"
+  inputs:
+    rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/publish'
+    includeRootFolder: false
+    archiveType: 'zip'
+    archiveFile: '$(Build.ArtifactStagingDirectory)/BCATPAngular.zip'
+    replaceExistingArchive: true
+
+# Publish the ZIP as the artifact
+- task: PublishBuildArtifacts@1
+  displayName: "Publish ZIP artifact"
+  inputs:
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)/BCATPAngular.zip'
+    ArtifactName: 'drop'

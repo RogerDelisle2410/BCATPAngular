@@ -1,0 +1,159 @@
+
+* {
+  box-sizing: border-box;
+}
+
+  *:before,
+  *:after {
+    box-sizing: border-box;
+  }
+
+html body {
+  height: 100%;
+  position: relative;
+}
+
+/*btn {
+  font-size: 0.875em;
+  display: block;*/
+   /* left: -60px;*/
+  /*margin-top: 35px;
+  width: 100%;
+}*/
+
+.modal-dialog {
+  position: center;
+  /*display: table;*/ /* This is important */
+  /*overflow-y: auto;
+  overflow-x: auto;*/
+  width: auto;
+  height: auto;
+  /* min-width: 300px;*/
+}
+
+.img1 {
+  height: auto;
+  width: auto;
+  position: center;
+}
+.img2 {
+  width: 120px;
+  height: 85px;
+  float: right;
+ 
+}
+.button1 {
+  float: right;
+  margin-top: 5px;
+}
+button1:disabled,
+.btn:disabled {
+  pointer-events: none !important;
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+.button2 {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+button2:disabled,
+.btn:disabled {
+  pointer-events: none !important;
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+.button3 {
+  margin-top: 30px;
+  word-wrap: break-word;
+  display: inline-block;
+  color: red;
+}
+button3:disabled,
+.btn:disabled {
+  pointer-events: none !important;
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+.button4 {
+  margin-top: 30px;
+  word-wrap: break-word;
+  display: inline-block;
+  color: green;
+}
+.button5 {
+  margin-top: -13px;
+  margin-bottom: -15px;
+  word-wrap: break-word;
+  display: inline-block;
+  color: blue;
+}
+.button6 {
+  margin-top: -13px;
+  margin-bottom: -15px;
+  word-wrap: break-word;
+  display: inline-block;
+  color: red;
+}
+button6:disabled,
+.btn:disabled {
+  pointer-events: none !important;
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+
+.button7 {
+  margin-top: -13px;
+  margin-bottom: -15px;
+  word-wrap: break-word;
+  display: inline-block;
+  color: green;
+}
+input {
+  width: 200px;
+  height: 25px;
+  display: inline-block;
+}
+.footer1 {
+  float: right;
+  display: block;
+  height: 30px;
+}
+.h5a {
+  color: blue;
+  text-decoration: underline;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.href1 {
+  color: blue;
+  text-decoration: underline;
+  padding-left: 20px;
+  word-wrap: break-word
+}
+.href2 {
+  color: blue;
+  text-decoration: underline;
+  word-wrap: break-word;
+}
+.td1 {
+  width: 25%;
+  padding-left: 30px;
+  word-wrap: break-word;
+  font-size: 16px;
+}
+.td2 {
+  font-size: 16px;
+  text-align: left;
+  width: 40%;
+  word-wrap: break-word;
+}
+.td3 {
+  font-size: 16px;
+  width: 10%;
+  word-wrap: break-word;
+}
+.td4 {
+  font-size: 16px;
+  width: 10%;
+  word-wrap: break-word;
+}
